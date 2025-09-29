@@ -1,0 +1,68 @@
+platform: win32
+architecture: x64
+hostname: LAPTOP-MONSRA5E
+cpuModel: AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx  
+cpuCores: 8
+totalMemory: 5.94 GB
+freeMemory: 0.77 GB
+uptime: 257.22 hours
+osType: Windows_NT
+osRelease: 10.0.26220
+network: {
+  "Wi-Fi": [
+    {
+      "address": "2401:4900:9716:f22b:9069:a753:135f:e386",
+      "netmask": "ffff:ffff:ffff:ffff::",
+      "family": "IPv6",
+      "mac": "00:e9:3a:b1:7a:c1",
+      "internal": false,
+      "cidr": "2401:4900:9716:f22b:9069:a753:135f:e386/64",
+      "scopeid": 0
+    },
+    {
+      "address": "2401:4900:9716:f22b:f944:f1f8:abe1:5d8f",
+      "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "family": "IPv6",
+      "mac": "00:e9:3a:b1:7a:c1",
+      "internal": false,
+      "cidr": "2401:4900:9716:f22b:f944:f1f8:abe1:5d8f/128",
+      "scopeid": 0
+    },
+    {
+      "address": "fe80::bb9e:c3ca:981c:14e5",
+      "netmask": "ffff:ffff:ffff:ffff::",
+      "family": "IPv6",
+      "mac": "00:e9:3a:b1:7a:c1",
+      "internal": false,
+      "cidr": "fe80::bb9e:c3ca:981c:14e5/64",
+      "scopeid": 13
+    },
+    {
+      "address": "192.168.82.15",
+      "netmask": "255.255.255.0",
+      "family": "IPv4",
+      "mac": "00:e9:3a:b1:7a:c1",
+      "internal": false,
+      "cidr": "192.168.82.15/24"
+    }
+  ],
+  "Loopback Pseudo-Interface 1": [
+    {
+      "address": "::1",
+      "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+      "family": "IPv6",
+      "mac": "00:00:00:00:00:00",
+      "internal": true,
+      "cidr": "::1/128",
+      "scopeid": 0
+    },
+    {
+      "address": "127.0.0.1",
+      "netmask": "255.0.0.0",
+      "family": "IPv4",
+      "mac": "00:00:00:00:00:00",
+      "internal": true,
+      "cidr": "127.0.0.1/8"
+    }
+  ]
+}
